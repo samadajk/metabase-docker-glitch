@@ -1,0 +1,4 @@
+{
+  "install": "echo 'Nothing to install'",
+  "start": "bash start.sh"
+}
